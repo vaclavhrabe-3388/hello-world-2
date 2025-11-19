@@ -1,0 +1,7 @@
+Timestamp: 2025-11-19T11:59:50.123337
+Random source: https://apnews.com
+Script directory: c:\Users\NB\OneDrive - Gymnazium Děčín\Documents\Vašek_2025_11_19
+Python executable: C:\Users\NB\OneDrive - Gymnazium Děčín\Documents\Vašek_2025_11_19\venv\Scripts\python.exe
+Python version: 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]
+Public IP: 195.39.44.178
+Local IP: 172.16.0.50
